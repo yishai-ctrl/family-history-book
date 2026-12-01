@@ -1,0 +1,5 @@
+{
+  "filed": [{"date": "1 Jan 2027", "to": "Demo city archive", "what": "Anna’s marriage certificate, 1909", "status": "waiting"}],
+  "to_request": [{"what": "Naturalization file of Anna Demo née Example", "where": "national archive (demo)", "cost": "small copy fee", "settles": "Birth date and arrival date."}],
+  "still_to_search": ["The newspaper archive (blocked by a bot check: search by hand)"]
+}

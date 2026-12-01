@@ -1,0 +1,23 @@
+{
+  "title": "From Oldtown to New City",
+  "title_html": "From Oldtown<br>to New City",
+  "file_name": "Example Family Book",
+  "kicker": "A family history",
+  "native_title": "Die Familie Example",
+  "subtitle": "The Example family: a weaver’s daughter, her brother, and the generations that followed (a demo book with invented people)",
+  "prepared_for": "Prepared for the Example family · a demonstration of the template",
+  "cover_image": "demo-square",
+  "cover_caption": "Oldtown’s market square, on an invented postcard",
+  "footer": "From Oldtown to New City",
+  "lang": "en",
+  "version": "v1",
+  "version_date": "1 January 2027",
+  "version_note": "First demo build of the template",
+  "intro_lead": "This book tells the story of the Example family as far back as the records reach. Every person in this demo is invented.",
+  "intro_html": "<p>It began with a few lines from the family: a great-grandmother called Anna who came over by ship, and a brother who was already there. From that starting point the search went through registers, passenger lists and censuses. [In a real book, describe here how the research went, step by step: what was found where, and what turned the story.]</p>",
+  "changes_html": "Nothing yet: this is the first edition. In later editions, list here what new evidence corrected.",
+  "glossary": [["Register", "The book in which a town recorded births, marriages and deaths."], ["Passenger list", "The list of everyone on board a ship, made at the port of departure."]],
+  "spelling_html": "<p>The family name appears in the records as Example, Exampel and Eksampel. These are spellings of one name. We print each name as the record spells it.</p>",
+  "colophon": "Prepared privately for the family. Not for publication.",
+  "style": {"no_em_dash": true}
+}

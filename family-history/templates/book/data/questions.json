@@ -1,0 +1,10 @@
+{
+  "open": [
+    {"q": "Was Anna born in 1880 or 1882?", "detail": "Her birth entry and the passenger list say 1880; the census says 1882.", "settle": "her marriage certificate or naturalization papers"},
+    {"q": "Was Hans a son of Anna and Peter?", "detail": "One census line lists a Hans Demo in the household.", "settle": "a birth record or a family memory"}
+  ],
+  "family": [
+    {"q": "Where is Anna buried?", "unlock": "A gravestone often gives the parents’ names and exact dates."},
+    {"q": "Does anyone have Anna’s naturalization certificate?", "unlock": "It would settle her birth date and arrival."}
+  ]
+}

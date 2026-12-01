@@ -1,0 +1,19 @@
+{
+  "name": "family-history-book",
+  "owner": {
+    "name": "yishai-ctrl"
+  },
+  "metadata": {
+    "description": "Turn a few family memories into a researched, sourced family history book with Claude."
+  },
+  "plugins": [
+    {
+      "name": "family-history",
+      "source": "./family-history",
+      "description": "Interviews you about your family, researches archives with parallel agents, and builds a sourced, versioned family history book (PDF) with a tree, profiles, documents and a timeline.",
+      "version": "1.0.0",
+      "license": "MIT",
+      "keywords": ["genealogy", "family history", "family tree", "archives", "book"]
+    }
+  ]
+}

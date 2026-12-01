@@ -1,0 +1,19 @@
+{
+  "name": "family-history",
+  "description": "Interviews you about your family, researches archives with parallel agents, and builds a sourced, versioned family history book (PDF) with a tree, profiles, documents and a timeline.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Family History Book method"
+  },
+  "homepage": "https://github.com/yishai-ctrl/family-history-book",
+  "repository": "https://github.com/yishai-ctrl/family-history-book",
+  "license": "MIT",
+  "keywords": [
+    "genealogy",
+    "family history",
+    "family tree",
+    "archives",
+    "book"
+  ],
+  "icon": ".claude-plugin/icon.png"
+}

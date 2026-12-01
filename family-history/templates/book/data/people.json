@@ -1,0 +1,27 @@
+{
+  "people": [
+    {"id": "josef", "name": "Josef Example", "native": "Josef Exampel", "gen": 1, "conf": "doc",
+     "lines": ["weaver, Oldtown", "named in his daughter’s birth entry"], "spouses": ["maria"],
+     "profile": {"role": "Great-great-grandfather", "dates": "about 1850 – unknown, Oldtown",
+       "rows": [["Born", "about 1850 [inf]"], ["Trade", "Weaver, house no. 22, Oldtown [doc]"], ["Wife", "Maria née Sample [doc]"], ["Children", "Anna (1880) [doc], Karl (about 1878) [fam]"]],
+       "story": "<p>Josef appears only once in the records so far: as the father in his daughter Anna’s birth entry of 1880, where he is called a weaver of house number 22. [doc] The family remembers the loom in the front room. [fam]</p>",
+       "docs": [["demo-birth", "Anna’s birth entry, 1880"]]}},
+    {"id": "maria", "name": "Maria Sample", "gen": 1, "conf": "doc", "lines": ["née Sample", "named in her daughter’s birth entry"], "spouses": ["josef"]},
+    {"id": "karl", "name": "Karl Example", "gen": 2, "conf": "fam", "parents": ["josef", "maria"], "parent_conf": "prob",
+     "lines": ["about 1878, Oldtown", "in New City by 1907"]},
+    {"id": "anna", "name": "Anna Example", "native": "Anna Exampel", "gen": 2, "conf": "doc", "parents": ["josef", "maria"], "parent_conf": "doc",
+     "lines": ["b. 4 March 1880, Oldtown", "seamstress; sailed 1907", "d. 1950, New City"], "spouses": ["peter"],
+     "profile": {"role": "Great-grandmother", "dates": "4 March 1880, Oldtown – 1950, New City",
+       "rows": [["Born", "4 March 1880, Oldtown [doc]"], ["Parents", "Josef Example and Maria née Sample [doc]"], ["Husband", "Peter Demo [doc]"], ["Trade", "Seamstress [doc]"], ["Crossing", "SS Demonstration, 1907 [doc]"], ["Died", "1950, New City [fam]"]],
+       "story": "<p>Anna sailed alone in 1907, aged 27, to join her brother Karl. [doc] Her census entries give her birth year as 1882, two years later than her birth entry. [inf]</p>",
+       "docs": [["demo-birth", "Birth entry, 1880"], ["demo-passenger", "Passenger list, 1907"]]}},
+    {"id": "otto", "name": "Otto Demo", "gen": 1, "conf": "doc", "side": "other", "lines": ["farmer, Hilltown"], "spouses": ["greta"]},
+    {"id": "greta", "name": "Greta Hill", "gen": 1, "conf": "doc", "side": "other", "lines": ["née Hill"], "spouses": ["otto"]},
+    {"id": "peter", "name": "Peter Demo", "gen": 2, "conf": "doc", "side": "other", "parents": ["otto", "greta"], "parent_conf": "doc",
+     "lines": ["b. 1876, Hilltown", "married Anna 1909"], "spouses": ["anna"]},
+    {"id": "rosa", "name": "Rosa Demo", "gen": 3, "conf": "doc", "parents": ["anna", "peter"], "parent_conf": "doc", "lines": ["b. 1910, New City"]},
+    {"id": "hans", "name": "Hans Demo", "gen": 3, "conf": "poss", "parents": ["anna", "peter"], "parent_conf": "poss", "lines": ["a possible son:", "one census line only"]},
+    {"id": "lena", "name": "Lena (living)", "gen": 4, "conf": "fam", "side": "direct", "living": true, "parents": ["rosa"], "parent_conf": "doc",
+     "lines": ["granddaughter of Anna"], "relation": "Anna’s granddaughter", "note": "For whom this book was made. [fam]"}
+  ]
+}

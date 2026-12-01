@@ -1,0 +1,6 @@
+[
+  {"key": "demo-birth", "title": "Birth entry, Oldtown, 1880", "caption": "Register of births, Oldtown, 1880, no. 17 (demo).",
+   "summary": "The entry that names Anna’s parents.", "rows": [["No.", "17"], ["Name", "Anna Example"], ["Born", "4 March 1880"], ["Father", "Josef Example, weaver"], ["Mother", "Maria née Sample"], ["House", "Oldtown no. 22"]], "shape": "side"},
+  {"key": "demo-passenger", "title": "Passenger list, SS Demonstration, 1907", "caption": "Passenger list, line 12 (demo).",
+   "rows": [["Name", "Example, Anna"], ["Age", "27"], ["Occupation", "seamstress"], ["Going to", "brother Karl, New City"]], "shape": "side"}
+]

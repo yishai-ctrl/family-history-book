@@ -1,0 +1,10 @@
+[
+  {"era": "In the old country"},
+  {"when": "about 1850", "what": "Josef Example born.", "label": "inf"},
+  {"when": "4 Mar 1880", "what": "Anna Example born in Oldtown, house no. 22.", "label": "doc"},
+  {"era": "The crossing"},
+  {"when": "1907", "what": "Anna sails on the SS Demonstration to join her brother Karl.", "label": "doc"},
+  {"era": "In the new country"},
+  {"when": "1909", "what": "Anna marries Peter Demo in New City.", "label": "doc"},
+  {"when": "1950", "what": "Anna dies in New City.", "label": "fam"}
+]
